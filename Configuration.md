@@ -1,7 +1,5 @@
 # Configuration
 
-<sup>:paperclip:</sup>*Whenever OpenOffice.org (OOo for short) is mentioned, this can generally be interpreted to include any office suite derived from OOo such as [Apache OpenOffice](https://www.openoffice.org) and [LibreOffice](https://www.libreoffice.org).*
-<br />
 <sup>:paperclip:</sup>*JODConverter uses milliseconds for all time values.*
 
 When using a DefaultOfficeManager, there are a number of settings that can be configured. Some of the default settings used by JODConverter have been chosen because they have a greater chance of working out of the box, but they are not necessarily the optimal ones.
