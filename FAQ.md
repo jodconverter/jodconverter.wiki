@@ -1,7 +1,5 @@
 # Frequently Asked Questions
 
-> Whenever OpenOffice.org (OOo for short) is mentioned, this can generally be interpreted to include any office suite derived from OOo such as [Apache OpenOffice](https://www.openoffice.org) and [LibreOffice](https://www.libreoffice.org).
-
 ## Table of Contents
 
 - [Do I really need to install OpenOffice.org in order to use JODConverter?](#do-i-really-need-to-install-openofficeorg-in-order-to-use-jodconverter)
