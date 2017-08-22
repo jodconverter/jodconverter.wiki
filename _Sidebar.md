@@ -6,7 +6,7 @@
   * [Command Line Tool](https://github.com/sbraconnier/jodconverter/wiki/Command-Line-Tool)
   * [Java Library](https://github.com/sbraconnier/jodconverter/wiki/Java-Library)
   * [Web Application](https://github.com/sbraconnier/jodconverter/wiki/Web-Application)
-  * [Using-Filters](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters)
+  * [Using Filters](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters)
 * [Supported Formats](https://github.com/sbraconnier/jodconverter/wiki/Supported-Formats)
 * [Performance](https://github.com/sbraconnier/jodconverter/wiki/Performance)
 * [FAQ](https://github.com/sbraconnier/jodconverter/wiki/FAQ)
