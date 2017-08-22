@@ -19,6 +19,22 @@ JodConverter
   .execute();
 ```
 
-Note that you can use more than 1 filter per conversion.
+Note that you can use more than 1 filter per conversion. Also, such a filter (page selector) is only required when the target format is not PDF. Indeed, when converting to PDF, you are better off using custom store properties:
+
+```java
+File inputFile = new File("document.rtf");
+File outputFile = new File("document.pdf");
+
+Map<String, Object> filterData = new HashMap<>();
+filterData.put("PageRange", "2");
+Map<String, Object> customProperties = new HashMap<>();
+customProperties.put("FilterData", filterData);
+
+JODConverter
+  .convert(inputFile)
+  .to(outputFile)
+  .storeWith(customProperties)
+  .execute();
+```
 
 **JODConverter** provides some [filters](https://github.com/sbraconnier/jodconverter/tree/master/jodconverter-core/src/main/java/org/jodconverter/filter/text) out of the box, but you can implement (and share obviously :blush:) any filter you need. Your filter must implement the [Filter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-core/src/main/java/org/jodconverter/filter/Filter.java) interface and is responsible to call the next filter in the filter chain.
