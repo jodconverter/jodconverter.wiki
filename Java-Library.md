@@ -7,7 +7,9 @@ File inputFile = new File("document.doc");
 File outputFile = new File("document.pdf");
 
 // Create an office manager using the default configuration.
-// The default port is 2002.
+// The default port is 2002. Note that when an office manager
+// is installed, it will be the one used by default when
+// a converter is created.
 final DefaultOfficeManager officeManager = DefaultOfficeManager.install(); 
 try {
 
