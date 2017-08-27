@@ -12,9 +12,10 @@ final File outputFile = new File("document.html");
 
 final PageSelectorFilter selectorFilter = new PageSelectorFilter(2);
 
-JodConverter
-  .convert(inputFile)
-  .filterWith(selectorFilter)
+LocalConverter
+  .builder()
+  .filterChain(selectorFilter)
+  .build()
   .to(outputFile)
   .execute();
 ```
@@ -33,6 +34,7 @@ customProperties.put("FilterData", filterData);
 LocalConverter
   .builder()
   .storeProperties(customProperties)
+  .build()
   .convert(inputFile)
   .to(outputFile)
   .execute();
