@@ -30,10 +30,11 @@ filterData.put("PageRange", "2");
 Map<String, Object> customProperties = new HashMap<>();
 customProperties.put("FilterData", filterData);
 
-JODConverter
+LocalConverter
+  .builder()
+  .storeProperties(customProperties)
   .convert(inputFile)
   .to(outputFile)
-  .storeWith(customProperties)
   .execute();
 ```
 
