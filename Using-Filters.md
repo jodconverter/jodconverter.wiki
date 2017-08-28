@@ -16,6 +16,7 @@ LocalConverter
   .builder()
   .filterChain(selectorFilter)
   .build()
+  .convert(inputFile)
   .to(outputFile)
   .execute();
 ```
