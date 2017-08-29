@@ -10,7 +10,7 @@ File outputFile = new File("document.pdf");
 // The default port is 2002. Note that when an office manager
 // is installed, it will be the one used by default when
 // a converter is created.
-final DefaultOfficeManager officeManager = DefaultOfficeManager.install(); 
+final LocalOfficeManager officeManager = LocalOfficeManager.install(); 
 try {
 
     // Start an office process and connect to the started instance (on port 2002).
