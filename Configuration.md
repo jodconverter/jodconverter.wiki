@@ -2,7 +2,7 @@
 
 > **JODConverter** uses milliseconds for all time values.
 
-When using a DefaultOfficeManager, there are a number of settings that can be configured. Some of the default settings used by **JODConverter** have been chosen because they have a greater chance of working out of the box, but they are not necessarily the optimal ones.
+When using a LocalOfficeManager, there are a number of settings that can be configured. Some of the default settings used by **JODConverter** have been chosen because they have a greater chance of working out of the box, but they are not necessarily the optimal ones.
 
 #### :1234:``portNumbers``&nbsp;&nbsp;and/or&nbsp;&nbsp;:capital_abcd:``pipeNames``
 OOo inter-process communication can use either TCP sockets and/or named pipes. Named pipes have the advantage of not taking up TCP ports (with their potential security implications), and they are marginally faster. However they require a native library to be loaded by the JVM, and this means having to set the `java.library.path` system property. That's why it's not the default. The path that needs to be added to `java.library.path` is different depending on the platform, but it should be the directory in the OOo installation containing libjpipe.
@@ -17,7 +17,7 @@ OOo inter-process communication can use either TCP sockets and/or named pipes. N
 // JODConverter to start 4 office processes when the
 // OfficeManager will be started.
 OfficeManager officeManager =
-    DefaultOfficeManager.builder()
+    LocalOfficeManager.builder()
         .portNumbers(2002, 2003, 2004, 2005);
         .build();
 ```
@@ -31,7 +31,7 @@ This property sets the office home directory of the office installation that wil
 // This example will force JODConverter to use the OpenOffice 4
 // installation that can be found using the specified path.
 OfficeManager officeManager =
-    DefaultOfficeManager.builder()
+    LocalOfficeManager.builder()
         .officeHome("D:\\Program Files (x86)\\OpenOffice 4");
         .build();
 ```
@@ -45,7 +45,7 @@ A process manager is used when JODConverter needs to deal with a started office 
 // This example will create an instance of the com.example.foo.CustomProcessManager
 // class that will be used buy the created OfficeManager.
 OfficeManager officeManager =
-    DefaultOfficeManager.builder()
+    LocalOfficeManager.builder()
         .processManager("com.example.foo.CustomProcessManager")
         .build();
 ```
@@ -56,7 +56,7 @@ This property sets the directory where temporary office profile directories will
 &nbsp;*Default*: The system temporary directory as specified by the `java.io.tmpdir` system property.
 
 #### :file_folder:``templateProfileDir``
-A DefaultOfficeManager creates temporary profile directories for its OOo processes, to avoid interfering with e.g. another OOo instance being used by the user. Using this property, you can provide a template profile directory containing customized settings. The OfficeManager will copy such template directory to the temporary profile, so OOo will use the same settings while still keeping the OOo instances separate.
+A LocalOfficeManager creates temporary profile directories for its OOo processes, to avoid interfering with e.g. another OOo instance being used by the user. Using this property, you can provide a template profile directory containing customized settings. The OfficeManager will copy such template directory to the temporary profile, so OOo will use the same settings while still keeping the OOo instances separate.
 
 A profile can be customized in OOo by selecting the Tools > Options menu item. Settings that may be worth customizing for automated conversions include e.g.
 
