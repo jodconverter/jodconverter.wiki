@@ -4,7 +4,7 @@ When converting a document, **JODConverter** allows you to modify the loaded sou
 
 Suppose you want to export only the second page of a RTF document as HTML. Using OOo, the faster way would be to select the second page, copy it (Ctrl+C), then select the whole document (Ctrl+A), and paste the previously copied page (Ctrl + V). Finally, you would use the File > Save As menu item to export your modified document as HTML.
 
-This is exactly what the [PageSelectorFilter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-core/src/main/java/org/jodconverter/filter/text/PageSelectorFilter.java) is doing. The following example will convert only the second page of a given source document:
+This is exactly what the [PageSelectorFilter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-local/src/main/java/org/jodconverter/filter/text/PageSelectorFilter.java) is doing. The following example will convert only the second page of a given source document:
 
 ```java
 final File inputFile = new File("document.rtf");
@@ -41,4 +41,4 @@ LocalConverter
   .execute();
 ```
 
-**JODConverter** provides some [filters](https://github.com/sbraconnier/jodconverter/tree/master/jodconverter-core/src/main/java/org/jodconverter/filter/text) out of the box, but you can implement (and share obviously :blush:) any filter you need. Your filter must implement the [Filter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-core/src/main/java/org/jodconverter/filter/Filter.java) interface and is responsible to call the next filter in the filter chain.
+**JODConverter** provides some [filters](https://github.com/sbraconnier/jodconverter/tree/master/jodconverter-local/src/main/java/org/jodconverter/filter/text) out of the box, but you can implement (and share obviously :blush:) any filter you need. Your filter must implement the [Filter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-local/src/main/java/org/jodconverter/filter/Filter.java) interface and is responsible to call the next filter in the filter chain.
