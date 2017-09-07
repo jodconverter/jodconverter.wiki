@@ -43,7 +43,7 @@ A process manager is used when JODConverter needs to deal with a started office 
 
 ```java
 // This example will create an instance of the com.example.foo.CustomProcessManager
-// class that will be used buy the created OfficeManager.
+// class that will be used by the created OfficeManager.
 OfficeManager officeManager =
     LocalOfficeManager.builder()
         .processManager("com.example.foo.CustomProcessManager")
