@@ -18,7 +18,7 @@ OOo inter-process communication can use either TCP sockets and/or named pipes. N
 // OfficeManager will be started.
 OfficeManager officeManager =
     LocalOfficeManager.builder()
-        .portNumbers(2002, 2003, 2004, 2005);
+        .portNumbers(2002, 2003, 2004, 2005)
         .build();
 ```
 
@@ -32,7 +32,7 @@ This property sets the office home directory of the office installation that wil
 // installation that can be found using the specified path.
 OfficeManager officeManager =
     LocalOfficeManager.builder()
-        .officeHome("D:\\Program Files (x86)\\OpenOffice 4");
+        .officeHome("D:\\Program Files (x86)\\OpenOffice 4")
         .build();
 ```
 
