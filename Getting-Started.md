@@ -7,13 +7,13 @@ It leverages [Apache OpenOffice](https://www.openoffice.org) or [LibreOffice](ht
 
 **JODConverter** automates all conversions supported by OpenOffice/LibreOffice. Supported conversions include:
 
-| Document Type | Input Format               | Output Format                            |
-| ------------- | -------------------------- | ---------------------------------------- |
-| Text          | DOC, DOCX, ODT, RTF, TEXT  | DOC, DOCX, HTML, ODT, PDF, PNG, RTF, TXT |
-| Spreadsheet   | CSV, ODS, TSV, XLS, XLSX   | CSV, HTML, ODS, PDF, PNG, TSV, XLS, XLSX |
-| Presentation  | ODP, PPT, PPTX             | HTML, ODP, PDF, PNG, PPT, PPTX, SWF      |
-| Drawing       | ODG                        | ODG, PDF, PNG, SWF                       |
-| Other         | HTML                       | DOC, DOCX, HTML, ODT, PDF, PNG, RTF, TXT |
+| Document Type | Input Format                    | Output Format                                 |
+| ------------- | ------------------------------- | --------------------------------------------- |
+| Text          | DOC, DOCX, ODT, OTT, RTF, TEXT  | DOC, DOCX, HTML, ODT, OTT, PDF, PNG, RTF, TXT |
+| Spreadsheet   | CSV, ODS, OTS, TSV, XLS, XLSX   | CSV, HTML, ODS, OTS, PDF, PNG, TSV, XLS, XLSX |
+| Presentation  | ODP, OTP, PPT, PPTX             | HTML, ODP, OTP, PDF, PNG, PPT, PPTX, SWF      |
+| Drawing       | ODG, OTG                        | ODG, OTG, PDF, PNG, SWF                       |
+| Other         | HTML                            | DOC, DOCX, HTML, ODT, OTT, PDF, PNG, RTF, TXT |
 
 
 **JODConverter** can be used in many different ways:
@@ -33,7 +33,7 @@ Add the following to your pom.xml:
 <dependencies>
    <dependency>
       <groupId>org.jodconverter</groupId>
-      <artifactId>jodconverter-core</artifactId>
+      <artifactId>jodconverter-local</artifactId>
       <version>${jodconverter.version}</version>
    </dependency>
 </dependencies>
@@ -47,5 +47,5 @@ Add the following to your build.gradle:
 ext {
     jodconverterVersion = 4.1.0
 }
-compile "org.jodconverter:jodconverter-core:$jodconverterVersion"
+compile "org.jodconverter:jodconverter-local:$jodconverterVersion"
 ```
