@@ -90,6 +90,11 @@ This property sets the maximum number of tasks an office process can execute bef
 
 &nbsp;*Default*: 200
 
+#### :white_check_mark:``disableOpengl``
+This property specifies whether OpenGL must be disabled when starting a new office process (LibreOffice only). Nothing will be done if OpenGL is already disabled according to the user profile used with the office process. If the option is changed, then office must be restarted.
+
+&nbsp;*Default*: false.
+
 #### :watch:``taskQueueTimeout``
 This property is used to set the maximum living time of a task in the conversion queue. The task will be removed from the queue if the waiting time is longer than this timeout and an OfficeException will be thrown.
 
