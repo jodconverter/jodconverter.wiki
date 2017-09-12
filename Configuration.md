@@ -91,7 +91,7 @@ This property sets the maximum number of tasks an office process can execute bef
 &nbsp;*Default*: 200
 
 #### :white_check_mark:``disableOpengl``
-This property specifies whether OpenGL must be disabled when starting a new office process (LibreOffice only). Nothing will be done if OpenGL is already disabled according to the user profile used with the office process. If the option is changed, then office must be restarted.
+This property specifies whether OpenGL must be disabled when starting a new office process (LibreOffice only). Nothing will be done if OpenGL is already disabled according to the user profile used with the office process. If the option is changed, then office must be restarted. If you have problems with crashing LO instances, you should test this property.
 
 &nbsp;*Default*: false.
 
