@@ -7,6 +7,7 @@
   * [Java Library](https://github.com/sbraconnier/jodconverter/wiki/Java-Library)
   * [Web Application](https://github.com/sbraconnier/jodconverter/wiki/Web-Application)
   * [Using Filters](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters)
+  * [LibreOffice Portable](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Portable)
 * [Supported Formats](https://github.com/sbraconnier/jodconverter/wiki/Supported-Formats)
 * [Performance](https://github.com/sbraconnier/jodconverter/wiki/Performance)
 * [FAQ](https://github.com/sbraconnier/jodconverter/wiki/FAQ)
