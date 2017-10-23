@@ -1,5 +1,3 @@
-# Performance
-
 Conversion performance varies widely depending on the input document size and complexity, input and output formats etc. Since conversions are done by OOo, raw conversion time is not something that can be improved by **JODConverter**.
 
 Just to give an idea the following table shows some benchmarks for converting different ODT documents to PDF:
