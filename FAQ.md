@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## Table of Contents
 
 - [Do I really need to install OpenOffice.org in order to use JODConverter?](#do-i-really-need-to-install-openofficeorg-in-order-to-use-jodconverter)
