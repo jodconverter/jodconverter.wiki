@@ -1,5 +1,3 @@
-# Using Filters
-
 When converting a document, **JODConverter** allows you to modify the loaded source document before it is stored into the target format. The source document itself will never be modified, only the loaded one will. What you can do as modifications is only limit by what you can do with OOo. Processing conversion using JODConverter is the same as opening the document yourself with OOo, apply your modifications, whatever they are, and then use the File > Save As menu item to save your document as the desired format (pdf, txt, docx, etc.).
 
 Suppose you want to export only the second page of a RTF document as HTML. Using OOo, the faster way would be to select the second page, copy it (Ctrl+C), then select the whole document (Ctrl+A), and paste the previously copied page (Ctrl + V). Finally, you would use the File > Save As menu item to export your modified document as HTML.
