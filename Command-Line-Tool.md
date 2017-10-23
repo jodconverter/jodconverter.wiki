@@ -1,5 +1,3 @@
-# Command Line Tool
-
 The command line tool provides a good way to check that everything is working, i.e. that you have the right OOo version installed etc. To convert a document, just use the provided batch file, located in the bin directory of the cli module distribution:
 
 ```
