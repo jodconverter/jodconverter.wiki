@@ -1,5 +1,3 @@
-# Usage as a Java Library
-
 Using **JODConverter** in your own Java application is very straightforward. The following example shows the skeleton code required to perform a one off conversion from a Word document to PDF:
 
 ```java
