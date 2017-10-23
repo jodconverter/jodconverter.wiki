@@ -1,5 +1,3 @@
-# Configuration
-
 > **JODConverter** uses milliseconds for all time values.
 
 When using a LocalOfficeManager, there are a number of settings that can be configured. Some of the default settings used by **JODConverter** have been chosen because they have a greater chance of working out of the box, but they are not necessarily the optimal ones.
