@@ -1,5 +1,3 @@
-# System Requirements
-
 To use **JODConverter** you need:
 
 * A Java runtime environment version 1.7 or higher.
