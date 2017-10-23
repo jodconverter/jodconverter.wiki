@@ -12,3 +12,5 @@
 * [Supported Formats](https://github.com/sbraconnier/jodconverter/wiki/Supported-Formats)
 * [Performance](https://github.com/sbraconnier/jodconverter/wiki/Performance)
 * [FAQ](https://github.com/sbraconnier/jodconverter/wiki/FAQ)
+* [Migration Guides](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guides)
+  * [4.1.0](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.1.0)
