@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Overview
 
 **JODConverter**, the Java OpenDocument Converter, converts documents between different office formats.
