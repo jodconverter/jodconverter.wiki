@@ -1,6 +1,6 @@
 * [Home](https://github.com/sbraconnier/jodconverter/wiki)
 * [Getting Started](https://github.com/sbraconnier/jodconverter/wiki/Getting-Started)
-* [Requirements](https://github.com/sbraconnier/jodconverter/wiki/Requirements)
+* [Requirements](https://github.com/sbraconnier/jodconverter/wiki/System-Requirements)
 * Usage
   * [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration)
   * [Command Line Tool](https://github.com/sbraconnier/jodconverter/wiki/Command-Line-Tool)
