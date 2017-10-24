@@ -4,14 +4,14 @@ This guide discusses migration from JODConverter version 4.0.0-RELEASE to versio
 Lots of work has been done for 4.1.0. The two major changes have been to create a new fluent API for performing document conversions, and to introduce a new module for [LibreOffice Online](https://wiki.documentfoundation.org/Development/LibreOffice_Online) support. The addition of this new module has had an impact on the project structure and thus, JODConverter users will have to update their dependency in order to reflect this change.
 
 ## Move to Java 7 for baseline
-JODConverter 4.1.0 is built using Java 7 JDK and will require Java 7 JRE at runtime (Java 8 also work).
+JODConverter 4.1.0 is built using Java 7 JDK and will require Java 7 JRE at runtime (Java 8 also works).
 
 ## All local stuff moved from jodconverter-core to jodconverter-local
-At first, the support for LibreOffice Online was all develop in the main `jodconverter-core` project. But I didn't liked the fact that it added more (HTTP) dependencies to the project. Even worse, the 4.0.0-RELEASE version of `jodconverter-core` requires an office installation (LibreOffice/Apache OpenOffice), and LibreOffice Online does not. It would have been pointless to offer an online converter that requires a local OOo installation.
+At first, the support for LibreOffice Online was all develop in the main `jodconverter-core` project. But I didn't like the fact that it added more (HTTP) dependencies to the project. Even worse, the 4.0.0-RELEASE version of `jodconverter-core` requires an office installation (LibreOffice/Apache OpenOffice), and LibreOffice Online does not. It would have been pointless to offer an online converter that requires a local OOo installation.
 
 So I decided to create 2 new modules that depend on the core module; `jodconverter-local` and `jodconverter-online`. All the classes required for local conversions was moved into the local module and all the new classes required for online conversions was moved into the online module. This way, the online module doesn't have all the OOo libraries as dependencies, nor the local module has the http-components libraries as dependencies.
 
-Since the `jodconverter-core` project is now a dependency of both the new modules, former JODConverter users must now use the `jodconverter-local` in their project, instead of `jodconverter-core`:
+Since the `jodconverter-core` project is now just a dependency of both the new modules, former JODConverter users must now use the `jodconverter-local` in their project, instead of `jodconverter-core`:
 
 ### Old Maven Setup 4.0.0-RELEASE
 
@@ -49,7 +49,7 @@ compile 'org.jodconverter:jodconverter-local:4.1.0'
 ```
 
 ## Using the new API
-Even if the 4.1.0 version is backward compatible (just changing maven dependency from jodconverter-core to jodconverter-core is enough), JODConverter users are encouraged to use the new API since the classes `DefaultOfficeManagerBuilder` and `OfficeDocumentConverter` are now deprecated.
+Even if the 4.1.0 version is backward compatible (just changing maven dependency from jodconverter-core to jodconverter-local is enough), JODConverter users are encouraged to use the new API since the classes `DefaultOfficeManagerBuilder` and `OfficeDocumentConverter` are now deprecated.
 
 Please read the [Usage as a Java Library](https://github.com/sbraconnier/jodconverter/wiki/Java-Library) wiki page to fully understand the new API.
 
