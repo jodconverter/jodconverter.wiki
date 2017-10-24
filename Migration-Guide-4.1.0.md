@@ -1,7 +1,7 @@
 This guide discusses migration from JODConverter version 4.0.0-RELEASE to version 4.1.0.
 
 ## Background
-Lots of work has been done for 4.1.0. The two major changes have been to create a new fluent API for performing document conversions, and to introduce a new module for [LibreOffice Online](https://wiki.documentfoundation.org/Development/LibreOffice_Online) support. The addition of this module this new module has had an impact on the project structure and thus, JODConverter users will have to update their dependency in order to reflect this change.
+Lots of work has been done for 4.1.0. The two major changes have been to create a new fluent API for performing document conversions, and to introduce a new module for [LibreOffice Online](https://wiki.documentfoundation.org/Development/LibreOffice_Online) support. The addition of this new module has had an impact on the project structure and thus, JODConverter users will have to update their dependency in order to reflect this change.
 
 ## Move to Java 7 for baseline
 JODConverter 4.1.0 is built using Java 7 JDK and will require Java 7 JRE at runtime (Java 8 also work).
