@@ -4,7 +4,7 @@ Collabora Online and LibreOffice Online have built-in functionality to process c
 
 You can also use the pre-built CODE (Collabora Online Development Edition) Docker container just for the conversions, to avoid the LibreOffice installation on your server.
 
-## Maven Setup
+### Maven Setup
 
 Add the following to your pom.xml:
 
@@ -21,7 +21,7 @@ Add the following to your pom.xml:
 </dependencies>
 ```
 
-## Gradle Setup
+### Gradle Setup
 
 Add the following to your build.gradle:
 
