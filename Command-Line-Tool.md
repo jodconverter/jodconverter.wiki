@@ -36,15 +36,15 @@ Displays help at the command prompt.
 
 #### -i, --office-home <dir>
 
-OOo home directory (optional; defaults to auto-detect).
+OOo home directory (optional; defaults to auto-detect). See [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration#file_folderofficehome)
 
 #### -k, --kill-process
 
-Kill existing office process (optional).
+Kill existing office process (optional). See [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration#white_check_markkillexistingprocess)
 
 #### -m, --process-manager <classname>
 
-Class name of the process manager to use (optional; defaults to auto-detect).
+Class name of the process manager to use (optional; defaults to auto-detect). See [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration#capital_abcdprocessmanager)
 
 #### -o, --overwrite
 
@@ -52,7 +52,7 @@ Overwrite existing output file (optional; defaults to false).
 
 #### -p, --port <arg>
 
-Office socket port (optional; defaults to 2002).
+Office socket port (optional; defaults to 2002). See [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration#1234portnumbersandorcapital_abcdpipenames)
 
 #### -r, --registry <file>
 
@@ -60,11 +60,11 @@ Document formats registry configuration file (optional).
 
 #### -t, --timeout <arg>
 
-Maximum conversion time in seconds (optional; defaults to 120).
+Maximum conversion time in seconds (optional; defaults to 120). See [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration#watchtaskexecutiontimeout)
 
 #### -u, --user-profile <dir>
 
-Use settings from the given OOo user installation directory (optional).
+Use settings from the given OOo user installation directory (optional). See [Configuration](https://github.com/sbraconnier/jodconverter/wiki/Configuration#file_foldertemplateprofiledir)
 
 #### -v, --version
 
@@ -87,7 +87,7 @@ Displays version information and exit.
    </beans>
    ```
 
-   A configuration file can be used to initialize the [filter chain](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters) that will be applied to the loaded document before it is saved to the desired format. Here's an example of a configuration file that will create a filter chain that will first insert a given text to the document, then will insert a graphic into it, and finally will apply the configured text strings replacement: 
+   A configuration file can be used to initialize the [filter chain](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters) that will be applied to the loaded document before it is saved to the desired format. Here's an example of a configuration to create a filter chain that will first insert a given text to the document, then will insert a graphic into it, and finally will apply the configured text strings replacement: 
 
    ```
    <?xml version="1.0" encoding="UTF-8"?>
@@ -136,6 +136,40 @@ Displays version information and exit.
            <ref bean="textReplacerFilter" />
          </list>
        </constructor-arg>
+     </bean>
+
+   </beans>
+   ```
+   
+   Combine with the *-c* switch, a configuration file can be used to initialize the [SSL Context](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Online#ssl-support) of the connection to the Libre Office Online server.
+
+   ```
+   <?xml version="1.0" encoding="UTF-8"?>
+   <beans xmlns="http://www.springframework.org/schema/beans"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+     <!-- Configure the SSL to secure communication with a Libre Office Online server. -->
+     <bean class="org.jodconverter.ssl.SslConfig">
+
+       <!-- Available properties
+       <property name="enabled" value="true" />
+       <property name="clientAuth" value="want" />
+       <property name="ciphers" value="ciphers" />
+       <property name="enabledProtocols" value="enabledProtocols" />
+       <property name="keyAlias" value="keyAlias" />
+       <property name="keyPassword" value="keyPassword" />
+       <property name="keyStore" value="keyStore" />
+       <property name="keyStorePassword" value="keyStorePassword" />
+       <property name="keyStoreType" value="keyStoreType" />
+       <property name="keyStoreProvider" value="keyStoreProvider" />
+       <property name="trustStore" value="trustStore" />
+       <property name="trustStorePassword" value="trustStorePassword" />
+       <property name="trustStoreType" value="trustStoreType" />
+       <property name="trustStoreProvider" value="trustStoreProvider" />
+       <property name="protocol" value="TLS" />
+       -->
+
      </bean>
 
    </beans>
