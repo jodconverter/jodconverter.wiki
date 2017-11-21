@@ -2,13 +2,23 @@ The command line tool provides a good way to check that everything is working, i
 
 ### Syntax
 
-The basic syntax of jodconverter-cli is
-
 ```
-jodconverter-cli test.odt test.pdf
+jodconverter-cli [options] infile outfile [infile outfile ...]
+```
+or
+```
+jodconverter-cli [options] -f output-format infile [infile ...]
 ```
 
 ### Parameters
+
+#### infile
+
+The input file to convert (required). When used with the **-f** switch, infile may contain wildcards to match multiple files to convert. Thus, it is possible with the jodconverter-cli tool to convert more than 1 file at the time.
+
+#### outfile
+
+The target file which is the result of the conversion.
 
 #### -a, --application-context <file>
 
@@ -141,7 +151,7 @@ Displays version information and exit.
    </beans>
    ```
    
-   Combine with the *-c* switch, a configuration file can be used to initialize the [SSL Context](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Online#ssl-support) of the connection to the Libre Office Online server.
+   Combine with the *-c* switch, a configuration file can be used to initialize the [SSL Context](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Online#ssl-support) of the connection to the Libre Office Online server:
 
    ```
    <?xml version="1.0" encoding="UTF-8"?>
@@ -152,23 +162,50 @@ Displays version information and exit.
      <!-- Configure the SSL to secure communication with a Libre Office Online server. -->
      <bean class="org.jodconverter.ssl.SslConfig">
 
-       <!-- Available properties
+       <!-- Indicates whether SSL support is enabled or not. -->
        <property name="enabled" value="true" />
-       <property name="clientAuth" value="want" />
-       <property name="ciphers" value="ciphers" />
+
+       <!-- Comma separated values of the supported SSL ciphers. Defaults to the JVM default values. -->
+       <property name="ciphers" value="ECDHE_RSA_WITH_AES_256_CBC_SHA384,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA" />
+
+       <!-- Comma separated values of the enabled SSL protocols. Defaults to the JVM default values. -->
        <property name="enabledProtocols" value="enabledProtocols" />
-       <property name="keyAlias" value="keyAlias" />
-       <property name="keyPassword" value="keyPassword" />
-       <property name="keyStore" value="keyStore" />
-       <property name="keyStorePassword" value="keyStorePassword" />
-       <property name="keyStoreType" value="keyStoreType" />
-       <property name="keyStoreProvider" value="keyStoreProvider" />
-       <property name="trustStore" value="trustStore" />
-       <property name="trustStorePassword" value="trustStorePassword" />
-       <property name="trustStoreType" value="trustStoreType" />
-       <property name="trustStoreProvider" value="trustStoreProvider" />
+
+       <!-- The alias that identifies the key in the key store. -->
+       <property name="keyAlias" value="keyalias" />
+
+       <!-- The password used to access the key in the key store. -->
+       <property name="keyPassword" value="keypassword" />
+
+       <!-- The path to the key store. -->
+       <property name="keyStore" value="/path/to/the/keystore.jks" />
+
+       <!-- The password used to load the key store. -->
+       <property name="keyStorePassword" value="keystorepassword" />
+
+       <!-- The type of key store. -->
+       <property name="keyStoreType" value="JKS" />
+
+       <!-- The provider for the key store. -->
+       <property name="keyStoreProvider" value="BC" />
+
+       <!-- The path to the trust store. -->
+       <property name="trustStore" value="/path/to/the/truststore.p12" />
+
+       <!-- The password used to load the trust store . -->
+       <property name="trustStorePassword" value="truststorepassword" />
+
+       <!-- The type of trust store. -->
+       <property name="trustStoreType" value="PKCS12" />
+
+       <!-- The provider for the trust store. -->
+       <property name="trustStoreProvider" value="SUN" />
+
+       <!-- The SSL protocol to use. Default to TLS. -->
        <property name="protocol" value="TLS" />
-       -->
+
+       <!-- Indicates whether hostname should be verify during SSL handshake. Defaults to true. -->
+       <property name="verifyHostname" value="true" />
 
      </bean>
 
