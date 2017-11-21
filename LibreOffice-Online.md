@@ -64,41 +64,63 @@ final OfficeManager manager =
         .build();
 ```
 
-When JODConverter online is used as a Command Line Tool, you must provide the SSL configuration through an application context configuration, which is the **-a** or **--application-context**:
+When JODConverter online is used as a Command Line Tool, you must provide the SSL configuration through an application context configuration file, which is the **-a** or **--application-context**. Here's an example of a SSL configuration file.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
-    
-	<!-- Configure the SSL to secure communication with a Libre Office Online server. -->
-	<bean class="org.jodconverter.ssl.SslConfig">
-        <property name="enabled" value="true" />
-        
-        <!-- Available properties
-        <property name="enabled" value="true" />
-        <property name="clientAuth" value="want" />
-        <property name="ciphers" value="ciphers" />
-        <property name="enabledProtocols" value="enabledProtocols" />
-        <property name="keyAlias" value="keyAlias" />
-        <property name="keyPassword" value="keyPassword" />
-        <property name="keyStore" value="keyStore" />
-        <property name="keyStorePassword" value="keyStorePassword" />
-        <property name="keyStoreType" value="keyStoreType" />
-        <property name="keyStoreProvider" value="keyStoreProvider" />
-        <property name="trustStore" value="trustStore" />
-        <property name="trustStorePassword" value="trustStorePassword" />
-        <property name="trustStoreType" value="trustStoreType" />
-        <property name="trustStoreProvider" value="trustStoreProvider" />
-        <property name="protocol" value="TLS" />
-        -->
-        
-        <property name="trustStore" value="src/integTest/resources/clienttruststore.jks" />
-        <property name="trustStorePassword" value="clienttruststore" />
-        <property name="verifyHostname" value="false" />
-        
-    </bean>
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+  <!-- Configure the SSL to secure communication with a Libre Office Online server. -->
+  <bean class="org.jodconverter.ssl.SslConfig">
+
+    <!-- Indicates whether SSL support is enabled or not. -->
+    <property name="enabled" value="true" />
+
+    <!-- Comma separated values of the supported SSL ciphers. Defaults to the JVM default values. -->
+    <property name="ciphers" value="ECDHE_RSA_WITH_AES_256_CBC_SHA384,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA" />
+
+    <!-- Comma separated values of the enabled SSL protocols. Defaults to the JVM default values. -->
+    <property name="enabledProtocols" value="enabledProtocols" />
+
+    <!-- The alias that identifies the key in the key store. -->
+    <property name="keyAlias" value="keyalias" />
+
+    <!-- The password used to access the key in the key store. -->
+    <property name="keyPassword" value="keypassword" />
+
+    <!-- The path to the key store. -->
+    <property name="keyStore" value="/path/to/the/keystore.jks" />
+
+    <!-- The password used to load the key store. -->
+    <property name="keyStorePassword" value="keystorepassword" />
+
+    <!-- The type of key store. -->
+    <property name="keyStoreType" value="JKS" />
+
+    <!-- The provider for the key store. -->
+    <property name="keyStoreProvider" value="BC" />
+
+    <!-- The path to the trust store. -->
+    <property name="trustStore" value="/path/to/the/truststore.p12" />
+
+    <!-- The password used to load the trust store . -->
+    <property name="trustStorePassword" value="truststorepassword" />
+
+    <!-- The type of trust store. -->
+    <property name="trustStoreType" value="PKCS12" />
+
+    <!-- The provider for the trust store. -->
+    <property name="trustStoreProvider" value="SUN" />
+
+    <!-- The SSL protocol to use. Default to TLS. -->
+    <property name="protocol" value="TLS" />
+
+    <!-- Indicates whether hostname should be verify during SSL handshake. Defaults to true. -->
+    <property name="verifyHostname" value="true" />
+
+  </bean>
 
 </beans>
 ```
