@@ -99,7 +99,7 @@ Displays version information and exit.
 
    A configuration file can be used to initialize the [filter chain](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters) that will be applied to the loaded document before it is saved to the desired format. Here's an example of a configuration to create a filter chain that will first insert a given text to the document, then will insert a graphic into it, and finally will apply the configured text strings replacement: 
 
-   ```
+   ```xml
    <?xml version="1.0" encoding="UTF-8"?>
    <beans xmlns="http://www.springframework.org/schema/beans"
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -153,7 +153,7 @@ Displays version information and exit.
    
    Combine with the *-c* switch, a configuration file can be used to initialize the [SSL Context](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Online#ssl-support) of the connection to the Libre Office Online server:
 
-   ```
+   ```xml
    <?xml version="1.0" encoding="UTF-8"?>
    <beans xmlns="http://www.springframework.org/schema/beans"
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
