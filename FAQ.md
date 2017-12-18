@@ -8,6 +8,7 @@
 - [Is there an option to set X \(image quality, layout mode, hidden text, etc\)?](#is-there-an-option-to-set-x-image-quality-layout-mode-hidden-text-etc)
 - [When converting to HTML using the webapp images are missing?](#when-converting-to-html-using-the-webapp-images-are-missing)
 - [When will the next JODConverter version be released?](#when-will-the-next-jodconverter-version-be-released)
+- [Is it possible to execute multiple conversion at the time?](#is-it-possible-to-execute-multiple-conversions-at-the-time)
 
 ### Do I really need to install OpenOffice.org in order to use JODConverter?
 
@@ -40,3 +41,18 @@ HTML is a bit special. Converting to most other formats results in a single outp
 ### When will the next JODConverter version be released?
 
 The project is maintained entirely on a voluntary basis in the developer's free time, so unfortunately there are no scheduled release dates.
+
+### Is it possible to execute multiple conversions at the time ?
+
+By default, JODConverter will start a single office instance, listening for conversion request on port 2002. In order to process more than 1 conversion at the time, you must start multiple office instances.
+
+This behavior can be achieved using the portNumbers configuration:
+
+// This example will use 4 TCP ports, which will cause
+// JODConverter to start 4 office processes when the
+// OfficeManager will be started.
+OfficeManager officeManager =
+    LocalOfficeManager.builder()
+        .portNumbers(2002, 2003, 2004, 2005)
+        .build();
+The example above shows how to start an office manager that would be able to process 4 conversions at the time. Note that the more office process you start, the more RAM will be consumed by LibreOffice or Apache OpenOffice.
