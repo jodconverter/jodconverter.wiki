@@ -48,6 +48,7 @@ By default, JODConverter will start a single office instance, listening for conv
 
 This behavior can be achieved using the portNumbers configuration:
 
+```java
 // This example will use 4 TCP ports, which will cause
 // JODConverter to start 4 office processes when the
 // OfficeManager will be started.
@@ -55,4 +56,6 @@ OfficeManager officeManager =
     LocalOfficeManager.builder()
         .portNumbers(2002, 2003, 2004, 2005)
         .build();
+```
+
 The example above shows how to start an office manager that would be able to process 4 conversions at the time. Note that the more office process you start, the more RAM will be consumed by LibreOffice or Apache OpenOffice.
