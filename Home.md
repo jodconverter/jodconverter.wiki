@@ -15,5 +15,7 @@
 * [FAQ](https://github.com/sbraconnier/jodconverter/wiki/FAQ)
 * [Release Notes](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes)
   * [4.1.0](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes-4.1.0)
+  * [4.1.1](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes-4.1.1)
 * [Migration Guides](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guides)
   * [4.1.0](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.1.0)
+  * [4.1.1](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.1.1)
