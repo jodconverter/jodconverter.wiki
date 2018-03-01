@@ -1,6 +1,6 @@
 # Change Log
 
-## [4.2.0](https://github.com/sbraconnier/jodconverter/tree/v4.2.0) (2018-02-21)
+## [4.2.0](https://github.com/sbraconnier/jodconverter/tree/v4.2.0) (2018-03-01)
 
 [Full Changelog](https://github.com/sbraconnier/jodconverter/compare/v4.2.0...HEAD)
 
