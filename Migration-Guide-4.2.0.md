@@ -58,6 +58,6 @@ compile "org.jodconverter:jodconverter-spring-boot-starter:$jodconverterVersion"
 
 ## Spring Boot JODConverter configuration changes
 
-Since the now user can use both the `jodconverter-local` and `jodconverter-online` modules in a Spring Boot application, the configurable JODConverter properties prefix has changed. Now there is 2 distincts prefix; `jodconverter.local` and `jodconverter.online`.
+Since the user can now use both the `jodconverter-local` and `jodconverter-online` modules in a Spring Boot application, the configurable JODConverter properties prefix has changed. Now there is 2 distincts prefix; `jodconverter.local` and `jodconverter.online`.
 
-A user migrating from 4.1.1 to 4.2.0 must now use `jodconverter.local` instead of `jodconverter` only.
+A user migrating from 4.1.1 to 4.2.0 must use `jodconverter.local` instead of `jodconverter` only.
