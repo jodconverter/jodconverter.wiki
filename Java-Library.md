@@ -21,7 +21,7 @@ try {
              .execute();
 } finally {
     // Stop the office process
-    OfficeUtils.stopQuietly(officeManager);
+    LocalOfficeUtils.stopQuietly(officeManager);
 }
 ```
 
