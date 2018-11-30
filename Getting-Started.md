@@ -26,7 +26,7 @@ Add the following to your pom.xml:
 
 ```xml
 <properties>
-    <jodconverter.version>4.2.1</jodconverter.version>
+    <jodconverter.version>4.2.2</jodconverter.version>
 </properties>
 <dependencies>
    <dependency>
@@ -43,7 +43,7 @@ Add the following to your build.gradle:
 
 ```groovy
 ext {
-    jodconverterVersion = 4.2.1
+    jodconverterVersion = 4.2.2
 }
 compile "org.jodconverter:jodconverter-local:$jodconverterVersion"
 ```
