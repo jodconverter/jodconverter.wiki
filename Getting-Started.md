@@ -3,7 +3,7 @@
 **JODConverter**, the Java OpenDocument Converter, converts documents between different office formats.
 It leverages [Apache OpenOffice](https://www.openoffice.org) or [LibreOffice](https://www.libreoffice.org), which provide arguably the best free import/export filters for OpenDocument and Microsoft Office formats available today.
 
-**JODConverter** automates all conversions supported by OpenOffice/LibreOffice. Supported conversions include **(but not limited to. All conversions by your OOo installation is supported by JODConverter)**:
+**JODConverter** automates all conversions supported by OpenOffice/LibreOffice. Supported conversions include **(but not limited to. All conversions supported by your OOo installation is supported by JODConverter)**:
 
 | Document Type | Input Format                         | Output Format                                                  |
 | ------------- | ------------------------------------ | -------------------------------------------------------------- |
