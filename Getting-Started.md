@@ -5,12 +5,15 @@ It leverages [Apache OpenOffice](https://www.openoffice.org) or [LibreOffice](ht
 
 **JODConverter** automates all conversions supported by OpenOffice/LibreOffice. Supported conversions include (but not limited to. All conversions by your OOo installation is supported by JODConverter):
 
-| Document Type | Input Format                    | Output Format                                 |
-| ------------- | ------------------------------- | --------------------------------------------- |
-| Text          | DOC, DOCX, ODT, OTT, RTF, TEXT  | DOC, DOCX, HTML, ODT, OTT, PDF, PNG, RTF, TXT |
-| Spreadsheet   | CSV, ODS, OTS, TSV, XLS, XLSX   | CSV, HTML, ODS, OTS, PDF, PNG, TSV, XLS, XLSX |
-| Presentation  | ODP, OTP, PPT, PPTX             | HTML, ODP, OTP, PDF, PNG, PPT, PPTX, SWF      |
-| Drawing       | ODG, OTG                        | ODG, OTG, PDF, PNG, SWF                       |
+| Document Type | Input Format                    | Output Format                                                        |
+| ------------- | ------------------------------- | -------------------------------------------------------------------- |
+| Text          | DOC, DOCX, ODT, OTT, RTF, TEXT  | DOC, DOCX, HTML, XHTML, JPG, ODT, OTT, FODT, PDF, PNG, RTF, SXW, TXT  
+         |
+| Spreadsheet   | CSV, ODS, OTS, TSV, XLS, XLSX   | CSV, HTML, XHTML, JPG, ODS, OTS, FODS, PDF, PNG, SXC, TSV, XLS, XLSX          
+         |
+| Presentation  | ODP, OTP, PPT, PPTX             | GIF, HTML, XHTML, JPG, ODP, OTP, FODP, PDF, PNG, PPT, PPTX, SWF, SXI, TIF, BMP |
+| Drawing       | ODG, OTG                        | GIF, JPG, ODG, OTG, FODG, PDF, PNG, SVG, SWF, TIF, VSD, VSDX, BMP        
+         |
 | Other         | HTML                            | DOC, DOCX, HTML, ODT, OTT, PDF, PNG, RTF, TXT |
 
 
