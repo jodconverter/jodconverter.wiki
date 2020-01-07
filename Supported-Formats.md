@@ -1,5 +1,9 @@
 **JODConverter** automates conversions that are actually performed by OOo. This means that if you can convert from format ABC to format XYZ from OOo (by opening ABC and saving/exporting to XYZ) then you can do the same with **JODConverter**. You just have to discover the magic string used by OOo as the export filter name. A useful list can be found in the [OpenOffice Wiki](https://wiki.openoffice.org/wiki/Framework/Article/Filter/FilterList_OOo_3_0). LibreOffice Wiki does not provide such a list but it should be the same as Apache OpenOffice for most of them.
 
+If the format you are looking for is not listed here, please try to manually convert your document and if it works, you can open an issue so the wiki could be updated.
+
+If the format you are looking for is listed here and the conversion fails, it could mean that the OOo version you are using does not support this format. If so, please try to manually convert your document.
+
 That said, **JODConverter** maintains a registry of the most common formats, their associated file extensions, mime types, and OOo filter names to simplify your life. These predefined conversions are shown in the following table:
 
 <table aligh="center">
