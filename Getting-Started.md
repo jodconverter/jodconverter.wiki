@@ -3,18 +3,15 @@
 **JODConverter**, the Java OpenDocument Converter, converts documents between different office formats.
 It leverages [Apache OpenOffice](https://www.openoffice.org) or [LibreOffice](https://www.libreoffice.org), which provide arguably the best free import/export filters for OpenDocument and Microsoft Office formats available today.
 
-**JODConverter** automates all conversions supported by OpenOffice/LibreOffice. Supported conversions include (but not limited to. All conversions by your OOo installation is supported by JODConverter):
+**JODConverter** automates all conversions supported by OpenOffice/LibreOffice. Supported conversions include **(but not limited to. All conversions by your OOo installation is supported by JODConverter)**:
 
-| Document Type | Input Format                    | Output Format                                                        |
-| ------------- | ------------------------------- | -------------------------------------------------------------------- |
-| Text          | DOC, DOCX, ODT, OTT, RTF, TEXT  | DOC, DOCX, HTML, XHTML, JPG, ODT, OTT, FODT, PDF, PNG, RTF, SXW, TXT  
-         |
-| Spreadsheet   | CSV, ODS, OTS, TSV, XLS, XLSX   | CSV, HTML, XHTML, JPG, ODS, OTS, FODS, PDF, PNG, SXC, TSV, XLS, XLSX          
-         |
-| Presentation  | ODP, OTP, PPT, PPTX             | GIF, HTML, XHTML, JPG, ODP, OTP, FODP, PDF, PNG, PPT, PPTX, SWF, SXI, TIF, BMP |
-| Drawing       | ODG, OTG                        | GIF, JPG, ODG, OTG, FODG, PDF, PNG, SVG, SWF, TIF, VSD, VSDX, BMP        
-         |
-| Other         | HTML                            | DOC, DOCX, HTML, ODT, OTT, PDF, PNG, RTF, TXT |
+| Document Type | Input Format                         | Output Format                                                  |
+| ------------- | ------------------------------------ | -------------------------------------------------------------- |
+| Text          | DOC, DOCX, ODT, OTT, RTF, TEXT, etc. | DOC, DOCX, HTML, JPG, ODT, OTT, FODT, PDF, PNG, RTF, TXT, etc. |
+| Spreadsheet   | CSV, ODS, OTS, TSV, XLS, XLSX, etc.  | CSV, HTML, JPG, ODS, OTS, FODS, PDF, PNG, TSV, XLS, XLSX, etc. |
+| Presentation  | ODP, OTP, PPT, PPTX, etc.            | GIF, HTML, JPG, ODP, OTP, FODP, PDF, PNG, PPT, PPTX, BMP, etc. |
+| Drawing       | ODG, OTG, etc.                       | GIF, JPG, ODG, OTG, FODG, PDF, PNG, SVG, TIF, VSD, BMP, etc.   |
+| Other         | HTML                                 | DOC, DOCX, HTML, JPG, ODT, OTT, FODT, PDF, PNG, RTF, TXT, etc. |
 
 
 **JODConverter** can be used in many different ways:
