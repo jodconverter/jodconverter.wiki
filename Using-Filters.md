@@ -2,7 +2,7 @@ When converting a document, **JODConverter** allows you to modify the loaded sou
 
 Suppose you want to export only the second page of a RTF document as HTML. Using OOo, the faster way would be to select the second page, copy it (Ctrl+C), then select the whole document (Ctrl+A), and paste the previously copied page (Ctrl + V). Finally, you would use the File > Save As menu item to export your modified document as HTML.
 
-This is exactly what the [PageSelectorFilter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-local/src/main/java/org/jodconverter/filter/text/PageSelectorFilter.java) is doing. The following example will convert only the second page of a given source document:
+This is exactly what the [PageSelectorFilter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-local/src/main/java/org/jodconverter/filter/PagesSelectorFilter.java) is doing. The following example will convert only the second page of a given source document:
 
 ```java
 final File inputFile = new File("document.rtf");
