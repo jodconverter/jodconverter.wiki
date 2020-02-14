@@ -39,4 +39,4 @@ LocalConverter
   .execute();
 ```
 
-**JODConverter** provides some [filters](https://github.com/sbraconnier/jodconverter/tree/master/jodconverter-local/src/main/java/org/jodconverter/filter/text) out of the box, but you can implement (and share obviously :blush:) any filter you need. Your filter must implement the [Filter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-local/src/main/java/org/jodconverter/filter/Filter.java) interface and is responsible to call the next filter in the filter chain.
+**JODConverter** provides some [filters](https://github.com/sbraconnier/jodconverter/tree/master/jodconverter-local/src/main/java/org/jodconverter/local/filter) out of the box, but you can implement (and share obviously :blush:) any filter you need. Your filter must implement the [Filter](https://github.com/sbraconnier/jodconverter/blob/master/jodconverter-local/src/main/java/org/jodconverter/local/filter/Filter.java) interface and is responsible to call the next filter in the filter chain.
