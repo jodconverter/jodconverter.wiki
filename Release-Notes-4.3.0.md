@@ -7,7 +7,7 @@
 **Implemented enhancements:**
 
 - Rename jodconverter-online module to jodconverter-remote [\#190](https://github.com/sbraconnier/jodconverter/issues/190)
-- Issues in java11 project [\#178](https://github.com/sbraconnier/jodconverter/issues/178)
+- Issues in java11, requiring package names refactoring [\#178](https://github.com/sbraconnier/jodconverter/issues/178)
 
 **Fixed bugs:**
 
