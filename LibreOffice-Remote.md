@@ -15,7 +15,7 @@ Add the following to your pom.xml:
 <dependencies>
    <dependency>
       <groupId>org.jodconverter</groupId>
-      <artifactId>jodconverter-online</artifactId>
+      <artifactId>jodconverter-remote</artifactId>
       <version>${jodconverter.version}</version>
    </dependency>
 </dependencies>
@@ -29,28 +29,28 @@ Add the following to your build.gradle:
 ext {
     jodconverterVersion = 4.3.0
 }
-compile "org.jodconverter:jodconverter-online:$jodconverterVersion"
+compile "org.jodconverter:jodconverter-remote:$jodconverterVersion"
 ```
 
 ## Using the module
 
-To convert documents using the Online module, you have to specify the address of a running Collabora Online or LibreOffice Online server.
+To convert documents using the remote module, you have to specify the address of a running Collabora Online or LibreOffice Online server.
 
 ### With Command Line Tool
 
-When a connection url is specified with the **-c** or **--connection-url**  option, the tool will use the Online module.
+When a connection url is specified with the **-c** or **--connection-url**  option, the tool will use the remote module.
 
 ### Java Library
 
 ```java
-final OnlineOfficeManager officeManager = OnlineOfficeManager.make("http://path/to/myLibreOfficeOnlineServer");
+final RemoteOfficeManager officeManager = RemoteOfficeManager.make("http://path/to/myLibreOfficeOnlineServer");
 ```
 
 See [Java Library](https://github.com/sbraconnier/jodconverter/wiki/Java-Library) for more.
 
 ### SSL Support
 
-When JODConverter online is used as a Java Library, you must provide the SSL configuration while building the OnlineOfficeManager:
+When JODConverter remote is used as a Java Library, you must provide the SSL configuration while building the RemoteOfficeManager:
 
 ```java
 final SslConfig sslConfig = new SslConfig();
@@ -58,13 +58,13 @@ sslConfig.setEnabled(true);
 sslConfig.setTrustStore("Path to the TrustStore");
 sslConfig.setTrustStorePassword("Password of the TrustStore");
 final OfficeManager manager =
-    OnlineOfficeManager.builder()
+    RemoteOfficeManager.builder()
         .urlConnection("http://path/to/myLibreOfficeOnlineServer")
         .sslConfig(sslConfig)
         .build();
 ```
 
-When JODConverter online is used as a Command Line Tool, you must provide the SSL configuration through an application context configuration file, which is the **-a** or **--application-context**. Here's an example of a SSL configuration file.
+When JODConverter remote is used as a Command Line Tool, you must provide the SSL configuration through an application context configuration file, which is the **-a** or **--application-context**. Here's an example of a SSL configuration file.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
