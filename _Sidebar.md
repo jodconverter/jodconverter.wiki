@@ -8,7 +8,7 @@
   * [Web Application](https://github.com/sbraconnier/jodconverter/wiki/Web-Application)
   * [Using Filters](https://github.com/sbraconnier/jodconverter/wiki/Using-Filters)
   * [LibreOffice Portable](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Portable)
-  * [LibreOffice Remote](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Remote)
+  * [LibreOffice Online](https://github.com/sbraconnier/jodconverter/wiki/LibreOffice-Online)
 * [Supported Formats](https://github.com/sbraconnier/jodconverter/wiki/Supported-Formats)
 * [Performance](https://github.com/sbraconnier/jodconverter/wiki/Performance)
 * [FAQ](https://github.com/sbraconnier/jodconverter/wiki/FAQ)
