@@ -9,6 +9,7 @@
 - [When converting to HTML using the webapp images are missing?](#when-converting-to-html-using-the-webapp-images-are-missing)
 - [When will the next JODConverter version be released?](#when-will-the-next-jodconverter-version-be-released)
 - [Is it possible to execute multiple conversions at the time?](#is-it-possible-to-execute-multiple-conversions-at-the-time)
+- [How could I set a password protection when converting a file to PDF?](#how-could-i-set-a-password-protection-when-converting-a-file-to-pdf)
 
 ### Do I really need to install OpenOffice.org in order to use JODConverter?
 
@@ -59,3 +60,43 @@ OfficeManager officeManager =
 ```
 
 The example above shows how to start an office manager that would be able to process 4 conversions at the time. Note that the more office process you start, the more RAM will be consumed by LibreOffice or Apache OpenOffice.
+
+### How could I set a password protection when converting a file to PDF?
+
+If you want to set a password protection when converting to PDF, you must set 2 filter properties, `EncryptFile` and `DocumentOpenPassword`.
+
+Here's how this could be done:
+
+```java
+File inputFile = new File("document.doc");
+File outputFile = new File("document.pdf");
+
+Map<String, Object> filterData = new HashMap<>();
+filterData.put("EncryptFile", true);
+filterData.put("DocumentOpenPassword", "test");
+Map<String, Object> customProperties = new HashMap<>();
+customProperties.put("FilterData", filterData);
+
+LocalConverter
+  .builder()
+  .storeProperties(customProperties)
+  .build()
+  .convert(inputFile)
+  .to(outputFile)
+  .execute();
+```
+
+OR
+
+```java
+Map<String, Object> filterData = new HashMap<>();
+filterData.put("EncryptFile", true);
+filterData.put("DocumentOpenPassword", "test");
+DocumentFormat format =
+    DocumentFormat.builder()
+        .from(DefaultDocumentFormatRegistry.PDF)
+        .storeProperty(DocumentFamily.TEXT, "FilterData", filterData)
+        .build();
+converter.convert(source).to(target).as(format).execute();
+```
+
