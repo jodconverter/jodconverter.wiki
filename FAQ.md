@@ -97,6 +97,6 @@ DocumentFormat format =
         .from(DefaultDocumentFormatRegistry.PDF)
         .storeProperty(DocumentFamily.TEXT, "FilterData", filterData)
         .build();
-converter.convert(source).to(target).as(format).execute();
+JodConverter.convert(source).to(target).as(format).execute();
 ```
 
