@@ -63,6 +63,8 @@ This property sets the directory where temporary office profile directories will
 
 &nbsp;*Default*: The system temporary directory as specified by the `java.io.tmpdir` system property.
 
+**NOTE** that [some OS automatically clean up the `java.io.tmpdir` directory periodically](https://github.com/sbraconnier/jodconverter/issues/220). It is recommended to check your OS to see if you have to set this property to a directory that won't be deleted.
+
 #### :file_folder:``templateProfileDir``
 A LocalOfficeManager creates temporary profile directories for its OOo processes, to avoid interfering with e.g. another OOo instance being used by the user. Using this property, you can provide a template profile directory containing customized settings. The OfficeManager will copy such template directory to the temporary profile, so OOo will use the same settings while still keeping the OOo instances separate.
 
