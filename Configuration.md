@@ -47,6 +47,16 @@ OfficeManager officeManager =
         .processManager("com.example.foo.CustomProcessManager")
         .build();
 ```
+
+#### :capital_abcd:``runAsArgs``
+This property specifies the sudo arguments that will be used with unix commands when JODConverter choose a unix process manager.
+
+```java
+OfficeManager officeManager =
+    LocalOfficeManager.builder()
+        .runAsArgs("sudo")
+        .build();
+```
             
 #### :file_folder:``workingDir``
 This property sets the directory where temporary office profile directories will be created. An office profile directory is created per office process launched. This property will also be used to create a temporary directory where files will be created when conversions are done using InputStream/OutputStream.
@@ -78,22 +88,32 @@ This property sets the delay, in milliseconds, between each try when trying to e
 
 &nbsp;*Default*: 250 (0.25 seconds)
 
-#### :watch:``taskExecutionTimeout``
-This property sets the maximum time allowed to process a task. If the processing time of a task is longer than this timeout, this task will be aborted and the next task is processed.
+#### :white_check_mark:``disableOpengl``
+This property specifies whether OpenGL must be disabled when starting a new office process (LibreOffice only). Nothing will be done if OpenGL is already disabled according to the user profile used with the office process. If the option is changed, then office must be restarted. If you have problems with crashing LO instances, you should test this property.
 
-&nbsp;*Default*: 120000 (2 minutes)
+&nbsp;*Default*: false.
+
+#### :white_check_mark:``startFailFast``
+This property controls whether the manager will "fail fast" if an office process cannot be started or the connection to the started process fails. If set to `true`, the start of a process will wait for the task to be completed, and will throw an exception if the office process is not started successfully or if the connection to the started process fails. If set to `false`, the task of starting the process and connecting to it will be submitted and will return immediately, meaning a faster starting process. Only error logs will be produced if anything goes wrong.
+
+&nbsp;*Default*: false.
+
+#### :white_check_mark:``keepAliveOnShutdown``
+This property controls whether the manager will keep the office process alive on shutdown. If set to `true`, the stop task will only disconnect from the office process, which will stay alive. If set to `false`, the office process will be stopped gracefully (or killed if could not been stopped gracefully).
+
+&nbsp;*Default*: false.
 
 #### :1234:``maxTasksPerProcess``
 This property sets the maximum number of tasks an office process can execute before restarting.
 
 &nbsp;*Default*: 200
 
-#### :white_check_mark:``disableOpengl``
-This property specifies whether OpenGL must be disabled when starting a new office process (LibreOffice only). Nothing will be done if OpenGL is already disabled according to the user profile used with the office process. If the option is changed, then office must be restarted. If you have problems with crashing LO instances, you should test this property.
-
-&nbsp;*Default*: false.
-
 #### :watch:``taskQueueTimeout``
 This property is used to set the maximum living time of a task in the conversion queue. The task will be removed from the queue if the waiting time is longer than this timeout and an OfficeException will be thrown.
 
 &nbsp;*Default*: 30000 (30 seconds)
+
+#### :watch:``taskExecutionTimeout``
+This property sets the maximum time allowed to process a task. If the processing time of a task is longer than this timeout, this task will be aborted and the next task is processed.
+
+&nbsp;*Default*: 120000 (2 minutes)
