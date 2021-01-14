@@ -73,10 +73,14 @@ A profile can be customized in OOo by selecting the Tools > Options menu item. S
 
 &nbsp;*Default*: By default, this temporary profile will be a new one created by OOo with its own defaults settings, and relies on the [-nofirststartwizard](https://wiki.openoffice.org/wiki/Framework/Article/Command_Line_Arguments) command line option.
 
-#### :white_check_mark:``killExistingProcess``
-This property specifies whether an existing office process is killed when starting a new office process for the same connection string.
+#### :capital_abcd:``existingProcessAction``
+This property specifies the action that must be taken when trying to start an office process with a connection string and that there already is a process running with the same connection string. Available options are:
+* **FAIL**: Indicates that the office manager must fail when trying to start an office process and there already is a process running with the same connection string. If that is the case, an exception is thrown.
+* **KILL**: Indicates that the manager must kill the existing office process when starting a new office process and there already is a process running with the same connection string.
+* **CONNECT**: Indicates that the manager must connect to the existing office process when starting a new office process and there already is a process running with the same connection string.
+* **CONNECT_OR_KILL**: Indicates that the manager must first try to connect to the existing office process when starting a new office process and there already is a process running with the same connection string. If the connection fails, then the manager must kill the existing office process.
 
-&nbsp;*Default*: true.
+&nbsp;*Default*: ExistingProcessAction.KILL.
 
 #### :watch:``processTimeout``
 This property sets the timeout, in milliseconds, when trying to execute an office process call (start/terminate).
