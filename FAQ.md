@@ -10,7 +10,7 @@
 - [When will the next JODConverter version be released?](#when-will-the-next-jodconverter-version-be-released)
 - [Is it possible to execute multiple conversions at the time?](#is-it-possible-to-execute-multiple-conversions-at-the-time)
 - [How could I set a password protection when converting a file to PDF?](#how-could-i-set-a-password-protection-when-converting-a-file-to-pdf)
-- [How could I specify the password of a password-protected file \(input file\) to convert ?]([#how-could-i-specify-the-password-of-a-password-protected-file-input-file-to-convert)
+- [How could I specify the password of a password-protected file \(input file\) to convert?](#how-could-i-specify-the-password-of-a-password-protected-file-input-file-to-convert)
 
 ### Do I really need to install OpenOffice.org in order to use JODConverter?
 
