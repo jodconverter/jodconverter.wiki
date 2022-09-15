@@ -10,6 +10,7 @@
 - [When will the next JODConverter version be released?](#when-will-the-next-jodconverter-version-be-released)
 - [Is it possible to execute multiple conversions at the time?](#is-it-possible-to-execute-multiple-conversions-at-the-time)
 - [How could I set a password protection when converting a file to PDF?](#how-could-i-set-a-password-protection-when-converting-a-file-to-pdf)
+- [How could I specify the password of a password-protected file \(input file\) to convert ?]([#how-could-i-specify-the-password-of-a-password-protected-file-input-file-to-convert)
 
 ### Do I really need to install OpenOffice.org in order to use JODConverter?
 
@@ -100,3 +101,33 @@ DocumentFormat format =
 JodConverter.convert(source).to(target).as(format).execute();
 ```
 
+### How could I specify the password of a password-protected file (input file) to convert?
+
+If you want to be able to convert a password-protected file, you must set the `Password` load property.
+
+Here's how this could be done:
+
+```java
+final File in = new File("path_to_password_protected_file");
+final File out = new File("path_to_output_file");
+
+final OfficeManager manager = LocalOfficeManager.builder().startFailFast(true).build();
+try {
+  manager.start();
+  Map<String, Object> loadProperties = new HashMap<>(LocalConverter.DEFAULT_LOAD_PROPERTIES);
+  loadProperties.put("Password", "myPassword");
+  LocalConverter.builder()
+      .officeManager(manager)
+      .loadProperties(loadProperties)
+      .build()
+      .convert(in)
+      .to(out)
+      .execute();
+
+} catch (Exception e) {
+  e.printStackTrace();
+} finally {
+  OfficeUtils.stopQuietly(manager);
+}
+```
+```
