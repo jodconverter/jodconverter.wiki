@@ -25,6 +25,7 @@
   * [4.4.1](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes-4.4.1)
   * [4.4.2](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes-4.4.2)
   * [4.4.3](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes-4.4.3)
+  * [4.4.4](https://github.com/sbraconnier/jodconverter/wiki/Release-Notes-4.4.4)
 * [Migration Guides](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guides)
   * [4.1.0](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.1.0)
   * [4.1.1](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.1.1)
@@ -37,4 +38,5 @@
   * [4.4.0](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.4.0)
   * [4.4.2](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.4.2)
   * [4.4.3](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.4.3)
+  * [4.4.4](https://github.com/sbraconnier/jodconverter/wiki/Migration-Guide-4.4.4)
 * [LICENSE](https://github.com/sbraconnier/jodconverter/wiki/LICENSE)
