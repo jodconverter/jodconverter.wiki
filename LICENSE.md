@@ -3,7 +3,7 @@ Copyright (c)
 * **2016 - present**; Simon Braconnier and contributors
 
 All rights reserved.<br>
-https://jodconverter.org
+https://github.com/sbraconnier/jodconverter
 
 JODConverter - Java OpenDocument Converter.
 
