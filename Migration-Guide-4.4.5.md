@@ -2,7 +2,7 @@ This guide discusses migration from JODConverter version 4.4.4 to version 4.4.5
 
 ## New Local Converter Option.
 
-There is a new option available when building a `LocalConverter`, named `localDocumentMode`.
+There is a new option available when building a `LocalConverter`, named `loadDocumentMode`.
 
 ```java
 final File inputFile = File("...")
