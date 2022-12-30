@@ -115,7 +115,7 @@ This property specifies whether OpenGL must be disabled when starting a new offi
 &nbsp;*Default*: false.
 
 #### :1234:``maxTasksPerProcess``
-This property sets the maximum number of tasks an office process can execute before restarting.
+This property sets the maximum number of tasks an office process can execute before restarting. 0 means infinite number of task (will never restart).
 
 &nbsp;*Default*: 200
 
