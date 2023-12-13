@@ -2,7 +2,7 @@
 
 When using a LocalOfficeManager, there are a number of settings that can be configured. Some of the default settings used by **JODConverter** have been chosen because they have a greater chance of working out of the box, but they are not necessarily the optimal ones.
 
-#### :1234:``portNumbers``&nbsp;&nbsp;and/or&nbsp;&nbsp;:capital_abcd:``pipeNames``
+#### :1234:``portNumbers`` and/or :capital_abcd:``pipeNames``
 OOo inter-process communication can use either TCP sockets and/or named pipes. Named pipes have the advantage of not taking up TCP ports (with their potential security implications), and they are marginally faster. However they require a native library to be loaded by the JVM, and this means having to set the `java.library.path` system property. That's why it's not the default. The path that needs to be added to `java.library.path` is different depending on the platform, but it should be the directory in the OOo installation containing libjpipe.
 
 - On Linux it's e.g.: java -Djava.library.path=/opt/openoffice.org/ure/lib
