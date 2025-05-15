@@ -1,6 +1,6 @@
 # Changelog
 
-## [v4.4.8](https://github.com/jodconverter/jodconverter/tree/v4.4.8) (2024-09-01)
+## [v4.4.8](https://github.com/jodconverter/jodconverter/tree/v4.4.8) (2025-05-15)
 
 [Full Changelog](https://github.com/jodconverter/jodconverter/compare/v4.4.7...v4.4.8)
 
