@@ -43,7 +43,7 @@ Add the following to your build.gradle:
 
 ```groovy
 ext {
-    jodconverterVersion = 4.4.0
+    jodconverterVersion = 4.4.9
 }
 compile "org.jodconverter:jodconverter-local:$jodconverterVersion"
 ```
