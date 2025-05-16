@@ -26,7 +26,7 @@ Add the following to your pom.xml:
 
 ```xml
 <properties>
-    <jodconverter.version>4.4.0</jodconverter.version>
+    <jodconverter.version>4.4.9</jodconverter.version>
 </properties>
 <dependencies>
    <dependency>
