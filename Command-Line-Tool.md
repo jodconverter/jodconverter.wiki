@@ -36,10 +36,6 @@ Output directory (optional; defaults to input directory).
 
 Output format (e.g. pdf).
 
-#### -g, --disable-opengl
-
-Disable OpenGL (optional).
-
 #### -h, --help
 
 Displays help at the command prompt.
